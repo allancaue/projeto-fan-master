@@ -1,0 +1,47 @@
+.form {
+  width: 100%;
+  max-width: 700px;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #333;
+  font-size: 28px;
+}
+
+.errorAlert {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.currentImage {
+  margin-bottom: 20px;
+}
+
+.currentImage p {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #333;
+}
+
+.currentImage img {
+  max-width: 100%;
+  max-height: 200px;
+  border-radius: 6px;
+  border: 2px solid #e0e0e0;
+}
+
+.submitButton {
+  width: 100%;
+  margin-top: 10px;
+}
+

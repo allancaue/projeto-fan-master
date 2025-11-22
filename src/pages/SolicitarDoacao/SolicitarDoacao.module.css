@@ -1,0 +1,79 @@
+.container {
+  min-height: calc(100vh - 70px);
+  padding: 40px 20px;
+  background-color: #f5f5f5;
+}
+
+.content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.doacaoInfo {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.doacaoInfo h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.doacaoInfo img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.doacaoInfo p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.location {
+  font-weight: 600;
+  color: #007bff;
+}
+
+.form {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .actions {
+    flex-direction: column;
+  }
+}
+

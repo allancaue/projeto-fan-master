@@ -1,0 +1,68 @@
+.fileInputGroup {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.required {
+  color: #dc3545;
+  margin-left: 4px;
+}
+
+.fileInputWrapper {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.fileInput {
+  position: absolute;
+  opacity: 0;
+  width: 0.1px;
+  height: 0.1px;
+  overflow: hidden;
+}
+
+.fileInputLabel {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 2px dashed #e0e0e0;
+  border-radius: 6px;
+  background-color: #f8f9fa;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  width: 100%;
+  color: #666;
+  font-size: 16px;
+}
+
+.fileInputLabel:hover {
+  border-color: #007bff;
+  background-color: #e7f3ff;
+  color: #007bff;
+}
+
+.fileInput:focus + .fileInputLabel {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.fileInput.error + .fileInputLabel {
+  border-color: #dc3545;
+}
+
+.errorMessage {
+  display: block;
+  margin-top: 6px;
+  color: #dc3545;
+  font-size: 14px;
+}
+

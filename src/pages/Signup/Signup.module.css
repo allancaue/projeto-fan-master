@@ -1,0 +1,31 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.content {
+  width: 100%;
+  max-width: 600px;
+}
+
+.loginLink {
+  text-align: center;
+  margin-top: 20px;
+  color: white;
+  font-size: 16px;
+}
+
+.loginLink a {
+  color: white;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.loginLink a:hover {
+  opacity: 0.8;
+}
+

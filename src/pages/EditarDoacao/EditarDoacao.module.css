@@ -1,0 +1,11 @@
+.container {
+  min-height: calc(100vh - 70px);
+  padding: 40px 20px;
+  background-color: #f5f5f5;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
